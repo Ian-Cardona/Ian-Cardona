@@ -1,4 +1,4 @@
-# Experience
+# Me?
 
-I've been practicing software engineering for half a decade now, both professionally and on the side.
+50% Machine 50% Caffeine.
 > *The limits of my language mean the limits of my world - Ludwig Wittgenstein*
